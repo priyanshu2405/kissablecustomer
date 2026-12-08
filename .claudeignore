@@ -1,0 +1,22 @@
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.mp4
+*.apk
+*.aab
+*.ipa
+.gradle/
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/.symlinks/
+.idea/
+*.iml
+.VS Code/

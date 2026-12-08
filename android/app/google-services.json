@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "398513895679",
+    "project_id": "kissable-user-app",
+    "storage_bucket": "kissable-user-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:398513895679:android:25c6b671009aed26bf74ca",
+        "android_client_info": {
+          "package_name": "com.kissable.userapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7YKlXedAc9NgLTzwJ73dPXkVywcEHvno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
